@@ -1,0 +1,23 @@
+# Unity generated folders
+Library/
+Temp/
+Obj/
+obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+.utmp/
+*_BurstDebugInformation_DoNotShip/
+
+# IDE & build artifacts
+.vs/
+.vscode/
+.vsconfig
+*.csproj
+*.sln
+*.apk
+*.aab
+
+# Files over 50 MB skipped for GitHub
+Assets/Sci-Fi UI/_SciFi_GUISkin_/atlas.png
