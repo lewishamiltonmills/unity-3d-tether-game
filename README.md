@@ -1,6 +1,8 @@
 # Orbital Slinger — Physics-Based 3D Tether Game
 
-![Orbital Slinger Gameplay Preview](https://lewishamiltonmills.github.io/assets/tethergame.png)
+[![Orbital Slinger Gameplay](https://lewishamiltonmills.github.io/assets/tethergame.png)](https://youtu.be/rXV46qGJ5b8)
+
+**[Watch Gameplay Demo on YouTube](https://youtu.be/rXV46qGJ5b8)**
 
 A physics-driven 3D orbital tether game built in **Unity 6 (C# / URP)** for a university game development project. Players launch through vertical space stages, latching onto static and moving orbital anchors to build tangential velocity, navigate hazards, outrun a rising pressure wave, and reach the goal portal for timed 1–3 star ratings.
 
